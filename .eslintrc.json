@@ -60,6 +60,33 @@
         },
         {
             "files": [
+                "src/js/landing.js"
+            ],
+            "globals": {
+                "ORGS": "readonly"
+            }
+        },
+        {
+            "files": [
+                "scripts/generate-ui-cache.js"
+            ],
+            "env": {
+                "node": true
+            }
+        },
+        {
+            "files": [
+                "scripts/speed-insights.js"
+            ],
+            "parserOptions": {
+                "sourceType": "module"
+            },
+            "env": {
+                "browser": true
+            }
+        },
+        {
+            "files": [
                 "scripts/validate-ideas-urls.js"
             ],
             "env": {
